@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section class="login-section">
+        <h2>Admin Login</h2>
+
+        <form>
+            <div class="input-group">
+                <label for="admin">Admin</label>
+                <input type="text" id="admin" name="admin" placeholder="Enter username name" required>
+            </div>
+
+            <div class="input-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" placeholder="Enter password" required>
+            </div>
+
+            <button type="submit">Login</button>
+        </form>
+    </section> <script src="script.js"></script>
+
+    <script src="script.js"></script>
+<script>document.querySelector("form").addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    let adminName = document.getElementById("admin").value;
+    let password = document.getElementById("password").value;
+
+    let correctAdmin = "admin";
+    let correctPassword = "123456";
+
+    if (adminName === correctAdmin && password === correctPassword) {
+        alert("Login Successful ✅");
+    } else {
+        alert("Password Invalid ❌");
+    }
+
+});</script>
+</body>
+</html>
